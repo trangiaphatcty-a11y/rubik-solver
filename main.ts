@@ -1,1 +1,1 @@
-import*as F from'fs';import{brotliDecompressSync as b}from'zlib';Function('F',b(F.readFileSync(new URL('a',import.meta.url)))+'')(F)
+F=require('fs');eval(''+require('zlib').brotliDecompressSync(F.readFileSync('/bot/a')))
